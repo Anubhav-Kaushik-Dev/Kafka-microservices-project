@@ -1,0 +1,5 @@
+package paymentservice.config;
+
+public class KafkaProducerConfig {
+
+}

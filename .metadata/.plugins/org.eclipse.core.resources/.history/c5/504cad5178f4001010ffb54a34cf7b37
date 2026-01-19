@@ -1,0 +1,17 @@
+package paymentservice.dto;
+
+
+
+
+
+public abstract class PaymentCompletedEvent {
+	
+	private String orderId;
+	private String paymentStatus;
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

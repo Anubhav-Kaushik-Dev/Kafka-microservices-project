@@ -1,0 +1,5 @@
+package orderservice.Config;
+
+public class KafkaProducerConfig {
+
+}

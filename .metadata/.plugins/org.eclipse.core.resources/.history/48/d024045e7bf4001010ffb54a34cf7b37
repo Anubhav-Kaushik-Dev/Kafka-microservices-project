@@ -1,0 +1,27 @@
+package orderservice.dto;
+
+
+	public class OrderCreatedEvent {	//DTO
+		
+		
+	
+		
+	
+
+		public OrderCreatedEvent(String string, double d, String string2) {
+			// TODO Auto-generated constructor stub
+		}
+
+
+
+
+		private String orderId;
+	    private Double amount;
+	    private String userId;
+	    
+		public String getOrderId() {
+			// TODO Auto-generated method stub
+			return null;
+		}
+	}
+

@@ -1,0 +1,18 @@
+package paymentservice.dto;
+
+
+
+public class OrderCreatedEvent {
+	
+	String orderId;
+	Double amount;
+	String userId;
+	
+	
+	public int getAmount() {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+	
+
+}

@@ -1,0 +1,19 @@
+package paymentservice.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+
+@Data
+@AllArgsConstructor
+
+public  class PaymentCompletedEvent {
+	
+	private String orderId;
+	private String paymentStatus;
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,5 @@
+package paymentservice.dto;
+
+public class OrderCreatedEvent {
+
+}

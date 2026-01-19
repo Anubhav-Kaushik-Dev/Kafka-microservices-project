@@ -1,0 +1,10 @@
+package paymentservice.dto;
+
+public abstract class PaymentCompleted {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,5 @@
+package paymentservice.service;
+
+public class OrderEventConsumer {
+
+}
